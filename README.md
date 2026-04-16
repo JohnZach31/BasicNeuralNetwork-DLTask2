@@ -1,9 +1,5 @@
 This project is a clean, "from-scratch" implementation of a single-layer neural network (a Perceptron) using only NumPy. It demonstrates the fundamental mechanics of backpropagation and gradient descent.
 
-Here is a professional `README.md` template you can use for your GitHub repository.
-
----
-
 # Simple Perceptron from Scratch
 
 A minimalist implementation of a single-layer neural network (Perceptron) built in Python using **NumPy**. This project demonstrates the core mathematical principles of machine learning, including forward propagation, error calculation, and weight optimization via backpropagation.
